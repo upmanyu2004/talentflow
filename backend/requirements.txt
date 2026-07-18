@@ -1,0 +1,15 @@
+# Runtime, test, and code-quality dependencies for the backend.
+fastapi
+uvicorn
+sqlalchemy
+alembic
+psycopg2-binary
+pydantic
+pydantic-settings
+python-jose
+passlib[bcrypt]
+python-multipart
+pytest
+httpx
+ruff
+black

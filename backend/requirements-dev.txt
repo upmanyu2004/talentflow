@@ -1,0 +1,4 @@
+# Development install that includes all backend requirements.
+-r requirements.txt
+# Runs the repository's local git-hook checks.
+pre-commit
